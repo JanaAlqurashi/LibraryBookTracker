@@ -1,0 +1,2 @@
+[2026-02-23T07:18:17.689819] INVALID OPERATION: "Bad Book:Author:123" - MalformedBookEntryException: Book entry must have exactly 4 fields: Title:Author:ISBN:Copies
+[2026-02-23T07:43:04.2040941] INVALID OPERATION: "Bad Book:Author:123" - MalformedBookEntryException: Book entry must have exactly 4 fields: Title:Author:ISBN:Copies
