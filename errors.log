@@ -1,2 +1,9 @@
 [2026-02-23T07:18:17.689819] INVALID OPERATION: "Bad Book:Author:123" - MalformedBookEntryException: Book entry must have exactly 4 fields: Title:Author:ISBN:Copies
 [2026-02-23T07:43:04.2040941] INVALID OPERATION: "Bad Book:Author:123" - MalformedBookEntryException: Book entry must have exactly 4 fields: Title:Author:ISBN:Copies
+[2026-02-26T06:13:23.5795646] INVALID OPERATIONS FILE: "" - Operations file not found: ..\operations.txt
+[2026-02-26T06:16:38.1056058] IO ERROR: "" - Failed to read operations: Input length = 1
+[2026-02-26T06:22:02.5458628] IO ERROR: "" - Failed to read operations: Input length = 1
+[2026-02-26T06:26:00.566865] IO ERROR: "" - Failed to read operations: Input length = 1
+[2026-02-26T06:28:22.5484348] INVALID OPERATION: "SEARCH:Clean Code" - MalformedBookEntryException: Book entry must be: Title:Author:ISBN:Copies
+[2026-02-26T06:28:22.578592] INVALID OPERATION: "SEARCH_ISBN:9780132350884" - MalformedBookEntryException: Book entry must be: Title:Author:ISBN:Copies
+[2026-02-26T06:28:22.578592] INVALID OPERATION: "ADD:Refactoring:Martin Fowler:9780201485677:3" - MalformedBookEntryException: Book entry must be: Title:Author:ISBN:Copies
